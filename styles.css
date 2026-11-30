@@ -103,6 +103,11 @@ h2 {
   height: 175px;
 }
 
+#github {
+  min-width: 225px;
+  margin: 0px 0px 0px -25px;
+}
+
 @media (min-width: 0px) {
 
   .item {
