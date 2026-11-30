@@ -105,7 +105,7 @@ h2 {
 
 #github {
   min-width: 225px;
-  margin: 0px 0px 0px -25px;
+  margin-left: -15px;
 }
 
 @media (min-width: 0px) {
