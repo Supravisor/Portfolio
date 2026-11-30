@@ -99,8 +99,13 @@ h2 {
   padding-left: 1em;
 }
 
-#git {
+#git, #github {
   height: 175px;
+}
+
+#github {
+  min-width: 225px;
+  margin-left: -15px;
 }
 
 @media (min-width: 0px) {
