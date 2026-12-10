@@ -414,6 +414,9 @@ class Projects extends React.Component {
     let tensorFlow1 = new Project("TensorFlow 2.0 console", "https://raw.githubusercontent.com/Supravisor/Portfolio/refs/heads/main/images/projects/TensorFlow1.png", "screen grab of TensorFlow 2.0 console", "This is a console for TensorFlow 2.0 to generate code for creating, viewing, and modifying Tensors.", "github.com/Supravisor/TensorFlow_1",  30, 11);
     board.add(tensorFlow1);
 
+    let tensorFlow2 = new Project("TensorFlow Core Learning Algorithms", "https://raw.githubusercontent.com/Supravisor/Portfolio/refs/heads/main/images/projects/TensorFlow2.png", "screen grab of TensorFlow Core Learning Algorithms", "This is a TensorFlow 2.0 console for learning algorithms: linear regression and classification. I also created Jupyter notebooks using the code. This is no code console for the hidden Markov model.", "github.com/Supravisor/TensorFlow_2",  10, 1);
+    board.add(tensorFlow2);
+
     return (
       <div id={"projects"}>
         <div>{board.projects.map(el => <div className={"project-tile"}><p className={"project-title"} style={{background: this.props.titleProjects}}><a href={el.link} style={{color: this.props.anchor}}>{el.title}</a></p> <p className={"project-content"} style={{background: this.props.background, color: this.props.color}}><img src={el.image} alt={el.imageAlt} /><p>{el.description}</p> <article className={"project-percentages"}>HTML <span>{el.percentages[0]}%</span></article> <article className={"project-percentages"}>CSS <span>{el.percentages[1]}%</span></article> <article className={"project-percentages"}>JS <span>{el.percentages[2]}%</span></article></p></div>)}</div>
