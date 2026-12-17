@@ -442,6 +442,7 @@ class Projects extends React.Component {
     return (
       <div id={"projects"}>
         <div>{board.projects.map(el => <div className={"project-tile"}><p className={"project-title"} style={{background: this.props.titleProjects}}><a href={el.link} style={{color: this.props.anchor}}>{el.title}</a></p> <p className={"project-content"} style={{background: this.props.background, color: this.props.color}}><img src={el.image} alt={el.imageAlt} /><p>{el.description}</p> <article className={"project-percentages"}>HyperText Markup Language <span>{el.percentages[0]}%</span></article> <article className={"project-percentages"}>Cascading Style Sheet <span>{el.percentages[1]}%</span></article> <article className={"project-percentages"}>JavaScript <span>{el.percentages[2]}%</span></article></p></div>)}</div>
+        <div>{board2.projects.map(el => <div className={"project-tile"}><p className={"project-title"} style={{background: this.props.titleProjects}}><a href={el.link} style={{color: this.props.anchor}}>{el.title}</a></p> <p className={"project-content"} style={{background: this.props.background, color: this.props.color}}><img src={el.image} alt={el.imageAlt} /><p>{el.description}</p> <article className={"project-percentages"}>HyperText Markup Language <span>{el.percentages[0]}%</span></article> <article className={"project-percentages"}>Cascading Style Sheet <span>{el.percentages[1]}%</span></article> <article className={"project-percentages"}>Jupyter Notebook <span>{el.percentages[2]}%</span></article></p></div>)}</div>
       </div>
     );
   }
